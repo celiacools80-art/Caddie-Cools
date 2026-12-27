@@ -1,27 +1,33 @@
 <!doctype html><html lang="fr-BE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Caddie Cools</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-180.png">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Caddie Cools"><meta name="theme-color" content="#1f3fae">
+<title>Caddie Cools</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/logo.svg"><link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Caddie Cools"><meta name="theme-color" content="#FBF7F2">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f3f6fb;--fg:#131a33;--card:#fff;--blue:#1f3fae;--yellow:#ffd43b;--red:#c92a3e;--line:#cfd8ea;color-scheme:light dark}
-@media(prefers-color-scheme:dark){:root{--bg:#0e1326;--fg:#eef1fb;--card:#19213d;--line:#34406a}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 ui-rounded,-apple-system,system-ui,sans-serif}
-header{background:var(--blue);color:#fff;padding:calc(env(safe-area-inset-top) + 14px) 16px 14px;font-weight:800;font-size:1.3rem;border-bottom:6px solid var(--yellow)}
-main{max-width:600px;margin:auto;padding:8px 16px calc(100px + env(safe-area-inset-bottom))}h2{font-size:1.7rem;line-height:1.15}
-h3{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--fg);margin:24px 0 4px}
-input,select,button,a{font:inherit;color:inherit;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:8px 12px}
+:root{--bg:#FBF7F2;--card:#F3EAE2;--line:#DFCFC2;--acc:#C86D51;--cafe:#6F4E37;--fg:#241B17;--sub:#5A4A42;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 Arial,Helvetica,sans-serif}
+h2,h3,header{font-family:Lora,Georgia,serif}h2{font-size:1.65rem;line-height:1.2}
+header{display:flex;gap:10px;align-items:center;font-weight:700;font-size:1.35rem;padding:calc(env(safe-area-inset-top) + 12px) 16px 12px;border-bottom:3px solid var(--acc)}
+header img{width:40px;height:40px;border-radius:10px}
+main{max-width:600px;margin:auto;padding:8px 16px calc(100px + env(safe-area-inset-bottom))}
+h3{display:flex;justify-content:space-between;align-items:center;color:var(--cafe);border-bottom:2px solid var(--cafe);margin:24px 0 4px}
+input,select,button,a{font:inherit;color:var(--fg);min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:8px 12px}
 label{display:block;margin:12px 0}label>input:not([type=checkbox]),label>select{display:block;width:100%}
-a,button{cursor:pointer;text-decoration:none;text-align:center}button.main{width:100%;margin:12px 0;background:var(--yellow);color:#131a33;border:0;font-weight:800}
-button.on{background:var(--blue);color:#fff}button.no{background:var(--red);color:#fff}
+a,button{cursor:pointer;text-decoration:none;text-align:center}button.main,button.on{background:var(--acc);border-color:var(--acc);color:var(--fg);font-weight:700}
+button.main{width:100%;margin:12px 0}button.no{background:#8C2F1B;color:#fff}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row a{flex:1}.row label{flex:1;margin:0}
-.check{display:flex;gap:10px;align-items:center;margin:4px 0;min-height:40px}.check input{width:22px;min-height:22px}
-.item{border-bottom:1px dashed var(--line)}.item span{flex:1}.item input:checked+span{text-decoration:line-through;opacity:.5}
+.check{display:flex;gap:10px;align-items:center;margin:4px 0;min-height:40px}input[type=checkbox]{width:22px;min-height:22px;accent-color:var(--cafe)}
+.item{display:grid;grid-template-columns:30px 1fr 1.7fr;gap:2px 8px;margin:0;padding:10px 0;border-bottom:1px solid var(--line)}
+.item input{grid-row:span 2}.item .nom{grid-column:2/4;font-weight:700}.item small{display:block;color:var(--sub);font-size:.8rem}.item b,.item small.prix{display:inline}
+.item input:checked~span{text-decoration:line-through}
 .pref{display:flex;gap:6px;align-items:center;margin:6px 0}.pref span{flex:1}
-.line{width:100%;margin:4px 0;text-align:left}.note{border-left:5px solid var(--yellow);background:var(--card);padding:12px}
-.ticket{background:var(--card);border:2px dashed var(--fg);padding:12px;display:flex;flex-direction:column;margin-bottom:12px}.ticket b{font-size:2.2rem}.bad{color:var(--red);font-weight:700}
-details{border-bottom:1px solid var(--line);padding:10px 0}summary b,summary small{display:block}.small{font-size:.85rem}
+.line{width:100%;margin:4px 0;text-align:left}.note,.ticket{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.ticket{display:flex;flex-direction:column;margin-bottom:12px}.ticket b{font-size:2.1rem}.bad{color:#8C2F1B;font-weight:700}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0}summary b,summary small{display:block}summary small{color:var(--sub)}.small{font-size:.9rem;color:var(--sub)}
 nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
 nav button{flex:1;border:0;padding:4px;font-size:.85rem}
-#toast{position:fixed;bottom:90px;left:16px;right:16px;background:var(--fg);color:var(--bg);padding:12px;border-radius:10px;display:none}#toast.on{display:block}
-</style></head><body><header>Caddie Cools</header><main id="app"></main><div id="toast" role="status"></div>
+#toast{position:fixed;bottom:90px;left:16px;right:16px;background:var(--fg);color:#fff;padding:12px;border-radius:10px;display:none}#toast.on{display:block}
+#gear{margin-left:auto;border:0;background:none;color:var(--cafe);min-width:44px;font-size:1.3rem}
+.pref small{display:block;color:var(--sub);font-size:.8rem}.px{width:76px}
+</style></head><body><header><img src="icons/logo.svg" alt="">Caddie Cools<button id="gear" aria-label="Ajuster mes prix réels">⚙︎</button></header><main id="app"></main><div id="toast" role="status"></div>
 <nav><button data-go="home">Accueil</button><button data-go="setup">Caddie</button><button data-go="recipes">Recettes</button><button data-go="list">Liste</button><button data-go="account">Compte</button></nav>
 <script src="data.js"></script><script src="app.js"></script></body></html>

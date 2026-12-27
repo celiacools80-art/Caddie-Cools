@@ -15,6 +15,16 @@ const F={
 "Tomates concassées":["g","Conserves",25,1,4,0,.22],"Huile d'olive":["ml","Épicerie",820,0,0,92,1],"Miel":["g","Épicerie",320,0,80,0,.9],
 "Chocolat":["g","Épicerie",540,6,55,32,1.1],"Farine":["g","Épicerie",350,10,72,1,.12],"Sucre":["g","Épicerie",400,0,100,0,.15],
 "Frites surgelées":["g","Surgelés",150,2,24,5,.28],"Épinards surgelés":["g","Surgelés",25,3,2,0,.3],"Glace vanille":["g","Surgelés",200,3,23,11,.6]};
+// Formats vendus (indicatifs, identiques pour toutes les enseignes) — "taille:prix€", * = familial
+const P={"Pain":"400:1.6,800:2.6*","Pistolet":"4:1.8,10:3.9*","Wrap":"6:1.9,12:3.3*","Banane":"1:0.3,6:1.6*","Pomme":"1:0.45,8:2.8*",
+"Tomate":"500:1.9,1000:3.2*","Carotte":"500:0.9,2000:2.4*","Poireau":"500:1.6,1000:2.7*","Chicon":"500:2.2,1000:3.8*","Brocoli":"500:1.8,1000:3.1*",
+"Courgette":"300:1,1000:2.8*","Salade":"200:1.4,400:2.4*","Oignon":"500:1,2000:2.8*","Pomme de terre":"1000:1.8,5000:6.5*","Champignon":"250:1.5,500:2.6*",
+"Poulet":"300:3.6,1000:9.5*","Bœuf haché":"250:2.9,1000:9.5*","Saucisse de porc":"300:2.8,900:7*","Jambon":"150:2.2,400:4.9*","Lardons":"150:1.7,400:3.8*",
+"Saumon":"250:6,750:15*","Cabillaud":"300:6.5,800:15*","Œuf":"6:1.9,12:3.3*","Lait":"1000:1.2","Yaourt nature":"500:1.2,1000:2.1*",
+"Fromage râpé":"200:2.3,500:4.1*","Beurre":"250:2.6,500:4.8*","Crème":"200:1.1,500:2.3*","Feta":"200:2.4,400:4.3*","Pâtes":"500:1,1000:1.7*","Riz":"500:1.3,2000:4.2*",
+"Flocons d'avoine":"500:1,1000:1.8*","Lentilles":"500:1.9,1000:3.3*","Pois chiches (bocal)":"240:0.9,480:1.5*","Thon":"112:1.6,336:4.2*",
+"Tomates concassées":"400:0.9,1200:2.3*","Huile d'olive":"500:5.5,1000:9.9*","Miel":"250:2.8,500:4.9*","Chocolat":"100:1.5,300:3.8*",
+"Farine":"1000:1.1","Sucre":"1000:1.5","Frites surgelées":"1000:2.6,2500:5.5*","Épinards surgelés":"450:1.3,1000:2.5*","Glace vanille":"500:2.5,1000:4.2*"};
 const AISLES=["Fruits & légumes","Boulangerie","Boucherie","Charcuterie","Poissonnerie","Crèmerie","Épicerie","Conserves","Surgelés"];
 const order=s=>s.split("").map(i=>AISLES[+i]);
 // ordre = profil de départ indicatif (chaque magasin diffère), modifiable dans l'app
