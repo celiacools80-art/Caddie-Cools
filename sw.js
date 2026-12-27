@@ -1,4 +1,4 @@
-const V="caddie-v6",FILES=["./","index.html","app.js","data.js","manifest.webmanifest","icons/logo.svg","icons/icon-180.png","icons/icon-512.png"];
+const V="caddie-v10",FILES=["./","./index.html","./app.js","./data.js","./manifest.webmanifest","./icons/icon-180.png","./icons/icon-512.png"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 // réseau d'abord (mises à jour), cache si hors ligne

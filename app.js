@@ -84,7 +84,7 @@ const multUI=()=>`<div class="row">${[1,2,3].map(n=>`<button data-mult="${n}" cl
 function ticket(){const t=total(C.plan,C.mult,C.store),d=C.budget-t;return`<div class="ticket"><span>Total estimé</span><b>${eur(t)}</b><span class="${d<0?"bad":""}">${d<0?"Dépassement de "+eur(-d):"Reste "+eur(d)} sur ${eur(C.budget)}</span></div>`}
 const macro=(a,m)=>`${Math.round(a[0]*m)} kcal, P ${Math.round(a[1]*m)} g, G ${Math.round(a[2]*m)} g, L ${Math.round(a[3]*m)} g`;
 const views={
-home:()=>`<h2>Une semaine de repas, une seule liste de courses.</h2><p>Choisis ton budget et ton magasin, coche tes repas, et fais tes courses rayon par rayon.</p>
+home:()=>`${$("header .logo").outerHTML.replace('class="logo"','class="hero"')}<h2>Une semaine de repas, une seule liste de courses.</h2><p>Choisis ton budget et ton magasin, coche tes repas, et fais tes courses rayon par rayon.</p>
 <div class="note"><b>Sur iPhone :</b> ouvre cette page dans Safari, touche Partager, puis « Sur l’écran d’accueil ».</div>
 <button class="main" data-go="${user?"setup":"account"}">Préparer mon caddie</button>`,
 account:()=>`<h2>Mon compte</h2><p>Un pseudo suffit. Tout reste sur cet appareil, sans mot de passe : ne l’utilise pas pour des infos privées.</p>

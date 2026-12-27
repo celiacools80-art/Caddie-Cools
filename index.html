@@ -1,5 +1,5 @@
 <!doctype html><html lang="fr-BE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Caddie Cools</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/logo.svg"><link rel="apple-touch-icon" href="icons/icon-180.png">
+<title>Caddie Cools</title><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20fill%3D%22%23FBF7F2%22/%3E%3Cg%20fill%3D%22none%22%20stroke-width%3D%2246%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M268%20184A102%20102%200%201%200%20268%20328%22%20stroke%3D%22%236F4E37%22/%3E%3Cpath%20d%3D%22M418%20184A102%20102%200%201%200%20418%20328%22%20stroke%3D%22%23C86D51%22/%3E%3C/g%3E%3C/svg%3E"><link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png"><link rel="manifest" href="./manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Caddie Cools"><meta name="theme-color" content="#FBF7F2">
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -7,7 +7,7 @@
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 Arial,Helvetica,sans-serif}
 h2,h3,header{font-family:Lora,Georgia,serif}h2{font-size:1.65rem;line-height:1.2}
 header{display:flex;gap:10px;align-items:center;font-weight:700;font-size:1.35rem;padding:calc(env(safe-area-inset-top) + 12px) 16px 12px;border-bottom:3px solid var(--acc)}
-header img{width:40px;height:40px;border-radius:10px}
+header .logo{border:1px solid var(--line);width:40px;height:40px;border-radius:10px}
 main{max-width:600px;margin:auto;padding:8px 16px calc(100px + env(safe-area-inset-bottom))}
 h3{display:flex;justify-content:space-between;align-items:center;color:var(--cafe);border-bottom:2px solid var(--cafe);margin:24px 0 4px}
 input,select,button,a{font:inherit;color:var(--fg);min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:8px 12px}
@@ -28,6 +28,7 @@ nav button{flex:1;border:0;padding:4px;font-size:.85rem}
 #toast{position:fixed;bottom:90px;left:16px;right:16px;background:var(--fg);color:#fff;padding:12px;border-radius:10px;display:none}#toast.on{display:block}
 #gear{margin-left:auto;border:0;background:none;color:var(--cafe);min-width:44px;font-size:1.3rem}
 .pref small{display:block;color:var(--sub);font-size:.8rem}.px{width:76px}
-</style></head><body><header><img src="icons/logo.svg" alt="">Caddie Cools<button id="gear" aria-label="Ajuster mes prix réels">⚙︎</button></header><main id="app"></main><div id="toast" role="status"></div>
+.hero{display:block;width:96px;height:96px;border:1px solid var(--line);border-radius:22px;margin-top:20px}
+</style></head><body><header><svg xmlns="http://www.w3.org/2000/svg" class="logo" role="img" aria-label="Logo CC" viewBox="0 0 512 512"><rect width="512" height="512" fill="#FBF7F2"/><g fill="none" stroke-width="46" stroke-linecap="round"><path d="M268 184A102 102 0 1 0 268 328" stroke="#6F4E37"/><path d="M418 184A102 102 0 1 0 418 328" stroke="#C86D51"/></g></svg>Caddie Cools<button id="gear" aria-label="Ajuster mes prix réels">⚙︎</button></header><main id="app"></main><div id="toast" role="status"></div>
 <nav><button data-go="home">Accueil</button><button data-go="setup">Caddie</button><button data-go="recipes">Recettes</button><button data-go="list">Liste</button><button data-go="account">Compte</button></nav>
 <script src="data.js"></script><script src="app.js"></script></body></html>
